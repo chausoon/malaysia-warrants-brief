@@ -239,11 +239,11 @@
 <body>
   <div class="topbar">
     <div class="nav"><b class="active">Dashboard</b><a href="warrants_filtered.html">Warrants</a><b>News</b><b>Screener</b><b>Charts</b><b>Maps</b></div>
-    <div class="toolbar"><span>Fri, Dec 11, 2026, 08:57 PM GMT+8</span><span class="pill">Theme</span><b>Malaysia</b></div>
+    <div class="toolbar"><span>Sat, Dec 12, 2026, 10:12 PM GMT+8</span><span class="pill">Theme</span><b>Malaysia</b></div>
   </div>
   <main>
     <section class="headline">
-      <div><span class="yellow">✦</span> Today, 08:57 PM <b>FBM KLCI 回落 -4.64 点至 1,531.84</b>，市场焦点：手套股、AI/芯片、油价与权重股获利回吐。</div>
+      <div><span class="yellow">✦</span> Today, 10:12 PM <b>FBM KLCI 回落 -4.64 点至 1,531.84</b>，市场焦点：手套股、AI/芯片、油价与权重股获利回吐。</div>
       <span><b class="down">-0.30%</b></span>
     </section>
 
@@ -251,31 +251,31 @@
       <button type="button" id="refreshPageBtn">更新页面</button>
       <button type="button" id="exportPngBtn">导出截图 PNG</button>
       <button type="button" id="exportReportBtn">导出报告 HTML</button>
-      <span class="export-status" id="exportStatus">资料生成：Fri, Dec 11, 2026, 08:57 PM GMT+8。若当前是 file:/// 本地页面，按钮只会重载本机 HTML，不会触发 15 分钟自动抓数。</span>
+      <span class="export-status" id="exportStatus">资料生成：Sat, Dec 12, 2026, 10:12 PM GMT+8。若当前是 file:/// 本地页面，按钮只会重载本机 HTML，不会触发 15 分钟自动抓数。</span>
     </section>
 
     <section class="grid4">
       <article class="market-card">
-        <div class="market-title"><h2>FBM KLCI</h2><span>30D daily OHLC · 2026-12-11 · 更新 2026-12-11 20:57 GMT+8</span><strong class="down">1,531.84 -0.30%</strong></div>
+        <div class="market-title"><h2>FBM KLCI</h2><span>30D daily OHLC · 2026-12-11 · 更新 2026-12-12 22:12 GMT+8</span><strong class="down">1,531.84 -0.30%</strong></div>
         <canvas class="klci-chart" id="klciChart"></canvas>
       </article>
       <article class="market-card">
-        <div class="market-title"><h2>Daily Candle</h2><span>8am-5pm · 更新 2026-12-11 20:57 GMT+8</span><strong>1,525.70 / 1,531.84</strong></div>
+        <div class="market-title"><h2>Daily Candle</h2><span>8am-5pm · 更新 2026-12-12 22:12 GMT+8</span><strong>1,525.70 / 1,531.84</strong></div>
         <canvas class="klci-chart" id="dailyCandleChart"></canvas>
       </article>
       <article class="market-card">
-        <div class="market-title"><h2>Volume</h2><span>30 trading days · latest missing · 更新 2026-12-11 20:57 GMT+8</span><strong>n/a</strong></div>
+        <div class="market-title"><h2>Volume</h2><span>30 trading days · 更新 2026-12-12 22:12 GMT+8</span><strong>159.39M</strong></div>
         <canvas class="klci-chart" id="volumeChart"></canvas>
       </article>
       <article class="market-card">
-        <div class="market-title"><h2>Sentiment</h2><span>TradingView latest breadth · 更新 2026-12-11 20:57 GMT+8</span><strong class="down">36.7% Bull</strong></div>
+        <div class="market-title"><h2>Sentiment</h2><span>TradingView latest breadth · 更新 2026-12-12 22:12 GMT+8</span><strong class="down">36.5% Bull</strong></div>
         <div class="sentiment-fallback">
           <div class="sentiment-meter">
-            <div class="sentiment-meter-fill" style="width:36.7%"></div>
+            <div class="sentiment-meter-fill" style="width:36.5%"></div>
           </div>
           <div class="sentiment-facts">
-            <div><small>上涨</small><b class="up">198</b></div>
-            <div><small>下跌</small><b class="down">342</b></div>
+            <div><small>上涨</small><b class="up">197</b></div>
+            <div><small>下跌</small><b class="down">343</b></div>
             <div><small>状态</small><b class="down">偏空</b></div>
           </div>
           <p>目前只有最新 breadth 快照，没有足够历史点可画趋势。</p>
@@ -286,48 +286,48 @@
     <section class="data-notes">
       
       <div class="data-note"><b>自动更新说明：</b>线上 GitHub Pages 由 GitHub Actions 在交易时段约每 15 分钟重新生成一次；若当前地址是 file:/// 本地页面，浏览器只会读取本机这份 index.html，不会自动同步线上更新。页面各区块旁的“更新”时间就是这份 HTML 的生成时间。</div>
-      <div class="data-note"><b>Volume 数据说明：</b>Volume 图为 Yahoo Finance `^KLSE` 最近 30 个交易日量能，周六、周日不包含在图内。 缺失日期：2026-12-11 Fri source missing。 若最新一日显示缺失或 0，通常表示指数成交量字段未更新或该源未提供。</div>
+      <div class="data-note"><b>Volume 数据说明：</b>Volume 图为 Yahoo Finance `^KLSE` 最近 30 个交易日量能；周六、周日不包含在图内。若最新一日显示 0，通常表示指数成交量字段未更新或该源未提供。</div>
       <div class="data-note"><b>Sector 1D 数据说明：</b>Sector 分组使用 Bursa Malaysia sector classification 大类名称；右上角数字是该板块成分股按市值加权后的当天涨跌幅。小线图是用成分股涨跌、成交额与市场宽度生成的 1D 快速走势视图，不是逐笔/逐分钟行情。</div>
     </section>
 
     <section class="market-context">
       <div class="panel">
-        <div class="section-title"><h2>FBM KLCI 大市走势与交易解读</h2><small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></div>
-        <ul><li>FBM KLCI 最新收在 1,531.84，日变动 -4.64 点（-0.30%），近 30 个交易日累计 -5.18%。</li><li>区间高低为 1,642.44 / 1,520.82；当前低于 20 日均线 1,570.23，短线趋势仍需观察量能能否配合。</li><li>市场宽度偏谨慎，跌股 342 多于涨股 198；成交活跃集中在 工业产品与服务，显示资金在主题股与权重股之间轮动。</li><li>新闻面显示：区域 AI 风险偏好提供支撑，但油价、地缘政治与权重股获利回吐压抑尾盘，整体情绪属于“指数偏弱、题材仍活跃”。</li></ul>
+        <div class="section-title"><h2>FBM KLCI 大市走势与交易解读</h2><small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></div>
+        <ul><li>FBM KLCI 最新收在 1,531.84，日变动 -4.64 点（-0.30%），近 30 个交易日累计 -5.18%。</li><li>区间高低为 1,642.44 / 1,520.82；当前低于 20 日均线 1,570.23，短线趋势仍需观察量能能否配合。</li><li>市场宽度偏谨慎，跌股 343 多于涨股 197；成交活跃集中在 电讯与媒体，显示资金在主题股与权重股之间轮动。</li><li>新闻面显示：区域 AI 风险偏好提供支撑，但油价、地缘政治与权重股获利回吐压抑尾盘，整体情绪属于“指数偏弱、题材仍活跃”。</li></ul>
       </div>
       <div class="panel">
-        <div class="section-title"><h2>大市新闻与情绪</h2><small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></div>
+        <div class="section-title"><h2>大市新闻与情绪</h2><small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></div>
         <div class="news-lines"><article class="news-line">
-        <div><b>Bursa Malaysia</b><time>2026-12-11</time></div>
+        <div><b>Malaysia-China Insight</b><time>2026-12-12</time></div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlBWMGVuQXFFSTNRcmUyU2pzeXVoTVRDSE9BRHZDdnNKVGZtOGxTTGx3eF9LMjlMWUtYd2lPLThjSi1UdjRfRmFLcFp0V2xVU05OdE44MWZiV1lLYWlpUjF6WTE3bTE1R0lCVTNnMjMtZVBEOGRCZ3NTejZWcW53UXZmeWRoWkR3V1dLblBhZHRKazJRLTZ0NUc4WThmUUVucVRXaXJROA?oc=5" target="_blank" rel="noopener">Bursa Malaysia to Trade in Tight Range Between 1,520 and 1,550 Next Week - Malaysia-China Insight</a></h3>
+        <p>Malaysia-China Insight 最新 Bursa / FBM KLCI 相关新闻，作为当天大市情绪参考。</p>
+      </article><article class="news-line">
+        <div><b>Bursa Malaysia</b><time>2026-12-12</time></div>
         <h3><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE10anl6ZUlWa1ZTVnAzM1ZnV3J0WU41M3IyYXliMXRsa1JFZW5sMU8wM0Vvc0JYUVZ0T1pSSjMxejFEM05kVW9YWllqand2VGNjcjJEQU9BVFlIekFSUDNPMmgxU3Y2Tm9nTHYzdFJUZ2w0OEtvaV9sTw?oc=5" target="_blank" rel="noopener">Market Data Overview - Bursa Malaysia - Bursa Malaysia</a></h3>
         <p>Bursa Malaysia 最新 Bursa / FBM KLCI 相关新闻，作为当天大市情绪参考。</p>
       </article><article class="news-line">
-        <div><b>Free Malaysia Today</b><time>2026-12-11</time></div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUduTHpiMS1ZZG50V2NsR0QtTjFxTTN3UUl0ZnJjVnhWOGgtYUE0RXdWa21oNV9nQ0JmMW9ySmxHRGI1Z1hrcWlYT1Ytd3RMM2p6SExFOWZlcW5pY0N1ZE84YU9YVUZ0bVg3ejJZYktYT0pSRFRRM0h0aVZGdGtkTHhPdDAxejJtYkVqM0ZaS1dvNEJXakVTcGw4dzNsUVdDcURXdDZfUjgwNU0?oc=5" target="_blank" rel="noopener">Bursa ends lower in line with regional peers - Free Malaysia Today</a></h3>
+        <div><b>BernamaBiz</b><time>2026-12-12</time></div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RYXlkb19NTFA2Z3JmVW5ZR0t0d1kybEpNQWJQczhJVjktZlZPemhGTkN4bVczZV8tZUNYMFBCV0JrUkhlc3ExLXAyeU1RbTkwY0ZKQw?oc=5" target="_blank" rel="noopener">Bursa Malaysia Ends Lower In Line With Regional Peers - BernamaBiz</a></h3>
         <p>收盘报道显示市场面对获利回吐或权重股压力，适合配合上方涨跌家数与成交额观察情绪。</p>
       </article><article class="news-line">
-        <div><b>Vocal</b><time>2026-12-11</time></div>
-        <h3><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlNuUUsyZ3hqeVp5WkkwUHYwVF9SYXNaeWcyQ3NDSktyMzc5Wks1dmhxbEpMdkI5cWhiaE9MYXl1S1FmZjY0WldERXV2MVM3WFkwYkgwd29nalo4QTRoeURmUTZWZEtYbS1iSU9tUUp4b2RFcG5hWEV4TGdsM2tDQmY2ZHFYY1RMY2dBR2haS1JVaHd6QWFpYUZOVnJRaVRDZ3hwM1RIcw?oc=5" target="_blank" rel="noopener">Bursa Malaysia Opens Lower as Nvidia Leadership Shake-up Weighs on Sentiment - Vocal</a></h3>
-        <p>早盘报道显示马股开盘偏强，通常与区域市场、权重股买盘或科技/公用事业题材有关。</p>
-      </article><article class="news-line">
-        <div><b>Free Malaysia Today</b><time>2026-12-11</time></div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV2lXUE9TZjJBT2JRaGNTVXBZY2h1T0dINzNkR0JYbUJUZm9TczdKd0QtWFBraVN1Z01WeURjSVhMVk1OdDI1YmJnTk9PTTlSZ09ZWU5KNUF5ZEt3TERPS0FXRkRzS3EwV2FOenBuUjhhMFFNSlB4Vm9wM09DRExaLTdfSTBTRTllNmlWVWJ6aDFrQUQ0cFZ6OEpDVWl1SC1Bb0FFbl9VTE12RGRHTmhGcTNHWUNqXzcwTWdPdkllRGRya01MZzFyTw?oc=5" target="_blank" rel="noopener">Bursa Malaysia opens lower, tracking Wall Street’s overnight losses - Free Malaysia Today</a></h3>
-        <p>早盘报道显示马股开盘偏谨慎，需留意权重股卖压和盘中成交是否改善。</p>
+        <div><b>BernamaBiz</b><time>2026-12-12</time></div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BcU9XZUxfUm50YW9WTzduT2lUY2VqMlJLVU10aEpHQkFnYXlnYnl3dko0Ym0wVkNDRGpWUHVndTB4bXdtRWhQR2ZzVXRGeEo4OUM4bQ?oc=5" target="_blank" rel="noopener">Bursa Malaysia Lower At Midday Tracking Weaker Regional Peers Amid Fed Rate, AI Jitters - BernamaBiz</a></h3>
+        <p>盘中新闻更新 FBM KLCI 与市场宽度，可用来判断当天资金是否继续追价或转向观望。</p>
       </article></div>
       </div>
     </section>
 
     <section class="breadth-row">
-      <div class="breadth-card"><small>Advancing / Declining <span class="inline-update" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</span></small><b><span class="up">198</span><span class="down">342</span></b><div class="bar"><i style="width:23.02325581395349%"></i><i style="width:39.76744186046511%"></i></div></div>
-      <div class="breadth-card"><small>30D KLCI <span class="inline-update" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</span></small><b><span class="down">-5.18%</span><span>1,615.60</span></b><div class="bar"><i style="width:29.262190881069465%"></i><i style="width:70.73780911893053%"></i></div></div>
-      <div class="breadth-card"><small>Top Sector Turnover <span class="inline-update" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</span></small><b><span>工业产品与服务</span><span>RM 195.36M</span></b><div class="bar"><i style="width:64%"></i><i style="width:36%"></i></div></div>
-      <div class="breadth-card"><small>Active Counters <span class="inline-update" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</span></small><b><span>860</span><span>stocks</span></b><div class="bar"><i style="width:58%"></i><i style="width:42%"></i></div></div>
-      <div class="breadth-card"><small>News Tone <span class="inline-update" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</span></small><b><span class="yellow">Mixed</span><span>rotation</span></b><div class="bar"><i style="width:52%"></i><i style="width:48%"></i></div></div>
+      <div class="breadth-card"><small>Advancing / Declining <span class="inline-update" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</span></small><b><span class="up">197</span><span class="down">343</span></b><div class="bar"><i style="width:22.906976744186046%"></i><i style="width:39.883720930232556%"></i></div></div>
+      <div class="breadth-card"><small>30D KLCI <span class="inline-update" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</span></small><b><span class="down">-5.18%</span><span>1,615.60</span></b><div class="bar"><i style="width:29.262190881069465%"></i><i style="width:70.73780911893053%"></i></div></div>
+      <div class="breadth-card"><small>Top Sector Turnover <span class="inline-update" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</span></small><b><span>电讯与媒体</span><span>RM 65.09M</span></b><div class="bar"><i style="width:64%"></i><i style="width:36%"></i></div></div>
+      <div class="breadth-card"><small>Active Counters <span class="inline-update" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</span></small><b><span>860</span><span>stocks</span></b><div class="bar"><i style="width:58%"></i><i style="width:42%"></i></div></div>
+      <div class="breadth-card"><small>News Tone <span class="inline-update" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</span></small><b><span class="yellow">Mixed</span><span>rotation</span></b><div class="bar"><i style="width:52%"></i><i style="width:48%"></i></div></div>
     </section>
 
     <section class="content-grid">
       <div class="tables-grid">
-        <div class="ticker-table"><div class="table-head"><span>Top Volume <small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></span><span>Daily</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>Volume</th></tr></thead><tbody><tr>
+        <div class="ticker-table"><div class="table-head"><span>Top Volume <small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></span><span>Daily</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>Volume</th></tr></thead><tbody><tr>
         <td><b>ZETRIX</b><span>Zetrix AI Bhd</span></td>
         <td>0.045</td>
         <td class="up">+12.50%</td>
@@ -378,7 +378,7 @@
         <td class="up">+10.11%</td>
         <td>20.40M</td>
       </tr></tbody></table></div>
-        <div class="ticker-table"><div class="table-head"><span>Top Turnover <small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></span><span>Daily</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>Value</th></tr></thead><tbody><tr>
+        <div class="ticker-table"><div class="table-head"><span>Top Turnover <small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></span><span>Daily</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>Value</th></tr></thead><tbody><tr>
         <td><b>MAYBANK</b><span>Malayan Banking Bhd.</span></td>
         <td>10.00</td>
         <td class="flat">0.00%</td>
@@ -429,16 +429,11 @@
         <td class="up">+0.54%</td>
         <td>RM39.30M</td>
       </tr></tbody></table></div>
-        <div class="ticker-table"><div class="table-head"><span>Top Gainers <small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></span><span>Value</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>RM</th></tr></thead><tbody><tr>
+        <div class="ticker-table"><div class="table-head"><span>Top Gainers <small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></span><span>Value</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>RM</th></tr></thead><tbody><tr>
         <td><b>DLADY</b><span>Dutch Lady Milk Industries Bhd.</span></td>
         <td>29.46</td>
         <td class="up">+1.59%</td>
         <td>0.460</td>
-      </tr><tr>
-        <td><b>PHB</b><span>Pegasus Heights Bhd</span></td>
-        <td>0.230</td>
-        <td class="up">+4500%</td>
-        <td>0.225</td>
       </tr><tr>
         <td><b>MCEMENT</b><span>Malayan Cement Bhd</span></td>
         <td>4.36</td>
@@ -479,8 +474,18 @@
         <td>2.98</td>
         <td class="up">+2.76%</td>
         <td>0.080</td>
+      </tr><tr>
+        <td><b>KLK</b><span>Kuala Lumpur Kepong Bhd.</span></td>
+        <td>20.62</td>
+        <td class="up">+0.29%</td>
+        <td>0.060</td>
       </tr></tbody></table></div>
-        <div class="ticker-table"><div class="table-head"><span>Top Losers <small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></span><span>Value</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>RM</th></tr></thead><tbody><tr>
+        <div class="ticker-table"><div class="table-head"><span>Top Losers <small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></span><span>Value</span></div><table><thead><tr><th>Ticker</th><th>Last</th><th>Change</th><th>RM</th></tr></thead><tbody><tr>
+        <td><b>PHB</b><span>Pegasus Heights Bhd</span></td>
+        <td>0.230</td>
+        <td class="down">-99.54%</td>
+        <td>-49.770</td>
+      </tr><tr>
         <td><b>NESTLE</b><span>Nestle (Malaysia) Bhd.</span></td>
         <td>98.90</td>
         <td class="down">-0.80%</td>
@@ -525,37 +530,12 @@
         <td>17.38</td>
         <td class="down">-1.59%</td>
         <td>-0.280</td>
-      </tr><tr>
-        <td><b>PPB</b><span>PPB Group Bhd.</span></td>
-        <td>8.62</td>
-        <td class="down">-2.05%</td>
-        <td>-0.180</td>
       </tr></tbody></table></div>
       </div>
       <div class="right-stack">
         <div class="panel">
-        <div class="section-title"><h2>Sector Heat Map</h2><small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></div>
+        <div class="section-title"><h2>Sector Heat Map</h2><small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></div>
           <div class="heatmap"><section class="heat-sector">
-        <header><b>INDUSTRIAL PRODUCTS &amp; SERVICES</b><span class="up">+104%</span></header>
-        <div class="heat-sub">工业产品与服务 · 216 counters · RM 195.36M</div>
-        <div class="heat-sector-body"><div class="heat-tile" style="flex-basis:46.2775701265646%;background:hsl(356 68% 30.46093750000001%);" title="Press Metal Aluminium Holdings Berhad · Industrial Products &amp; Services">
-            <b>PMETAL</b><span>-1.09%</span>
-          </div><div class="heat-tile" style="flex-basis:45.46535935782545%;background:#3f4959;" title="Sime Darby Bhd. · Industrial Products &amp; Services">
-            <b>SIME</b><span>0.00%</span>
-          </div><div class="heat-tile" style="flex-basis:44.68718273496202%;background:hsl(145 72% 29.442307692307693%);" title="Hextar Global Bhd. · Industrial Products &amp; Services">
-            <b>HEXTAR</b><span>+0.64%</span>
-          </div><div class="heat-tile" style="flex-basis:44.025466386649626%;background:hsl(356 68% 46%);" title="V.S. Industry Bhd. · Industrial Products &amp; Services">
-            <b>VS</b><span>-8.89%</span>
-          </div><div class="heat-tile" style="flex-basis:43.88761833613255%;background:hsl(145 72% 29.351351351351354%);" title="PETRONAS Chemicals Group Bhd. · Industrial Products &amp; Services">
-            <b>PCHEM</b><span>+0.60%</span>
-          </div><div class="heat-tile" style="flex-basis:43.88669433515542%;background:hsl(356 68% 33.90034965034963%);" title="UWC Bhd. · Industrial Products &amp; Services">
-            <b>UWC</b><span>-2.62%</span>
-          </div><div class="heat-tile" style="flex-basis:43.859399312898695%;background:hsl(145 72% 32.394531249999986%);" title="Mega Fortris Berhad · Industrial Products &amp; Services">
-            <b>MEGAFB</b><span>+1.95%</span>
-          </div><div class="heat-tile" style="flex-basis:43.53672803159087%;background:hsl(356 68% 33.46116504854372%);" title="Southern Cable Group Bhd. · Industrial Products &amp; Services">
-            <b>SCGBHD</b><span>-2.43%</span>
-          </div></div>
-      </section><section class="heat-sector">
         <header><b>TELECOMMUNICATIONS &amp; MEDIA</b><span class="up">+1.11%</span></header>
         <div class="heat-sub">电讯与媒体 · 17 counters · RM 65.09M</div>
         <div class="heat-sector-body"><div class="heat-tile" style="flex-basis:46.21134807752061%;background:hsl(145 72% 31.12499999999999%);" title="Telekom Malaysia Bhd. · Telecommunications &amp; Media">
@@ -795,6 +775,26 @@
           </div><div class="heat-tile" style="flex-basis:43.80017669354133%;background:hsl(356 68% 29.451612903225808%);" title="Ramssol Group Bhd. · Technology">
             <b>RAMSSOL</b><span>-0.65%</span>
           </div></div>
+      </section><section class="heat-sector">
+        <header><b>INDUSTRIAL PRODUCTS &amp; SERVICES</b><span class="down">-2.58%</span></header>
+        <div class="heat-sub">工业产品与服务 · 216 counters · RM 195.36M</div>
+        <div class="heat-sector-body"><div class="heat-tile" style="flex-basis:46.2775701265646%;background:hsl(356 68% 30.46093750000001%);" title="Press Metal Aluminium Holdings Berhad · Industrial Products &amp; Services">
+            <b>PMETAL</b><span>-1.09%</span>
+          </div><div class="heat-tile" style="flex-basis:45.46535935782545%;background:#3f4959;" title="Sime Darby Bhd. · Industrial Products &amp; Services">
+            <b>SIME</b><span>0.00%</span>
+          </div><div class="heat-tile" style="flex-basis:44.68718273496202%;background:hsl(145 72% 29.442307692307693%);" title="Hextar Global Bhd. · Industrial Products &amp; Services">
+            <b>HEXTAR</b><span>+0.64%</span>
+          </div><div class="heat-tile" style="flex-basis:44.025466386649626%;background:hsl(356 68% 46%);" title="V.S. Industry Bhd. · Industrial Products &amp; Services">
+            <b>VS</b><span>-8.89%</span>
+          </div><div class="heat-tile" style="flex-basis:43.88761833613255%;background:hsl(145 72% 29.351351351351354%);" title="PETRONAS Chemicals Group Bhd. · Industrial Products &amp; Services">
+            <b>PCHEM</b><span>+0.60%</span>
+          </div><div class="heat-tile" style="flex-basis:43.88669433515542%;background:hsl(356 68% 33.90034965034963%);" title="UWC Bhd. · Industrial Products &amp; Services">
+            <b>UWC</b><span>-2.62%</span>
+          </div><div class="heat-tile" style="flex-basis:43.859399312898695%;background:hsl(145 72% 32.394531249999986%);" title="Mega Fortris Berhad · Industrial Products &amp; Services">
+            <b>MEGAFB</b><span>+1.95%</span>
+          </div><div class="heat-tile" style="flex-basis:43.53672803159087%;background:hsl(356 68% 33.46116504854372%);" title="Southern Cable Group Bhd. · Industrial Products &amp; Services">
+            <b>SCGBHD</b><span>-2.43%</span>
+          </div></div>
       </section></div>
           <div class="heat-legend">
             <span><i style="background:hsl(145 72% 44%)"></i>上涨较强</span>
@@ -810,20 +810,10 @@
 
     <section>
       <div class="panel">
-        <div class="section-title"><h2>Top 5 Bursa Sector · 1D 走势</h2><small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></div>
+        <div class="section-title"><h2>Top 5 Bursa Sector · 1D 走势</h2><small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></div>
         <div class="sector-grid"><article class="sector-card">
         <div class="sector-title">
-          <div><b>1. INDUSTRIAL PRODUCTS &amp; SERVICES</b><span>工业产品与服务 · 216 counters</span></div>
-          <strong class="up"><small>加权涨跌</small>+104%</strong>
-        </div>
-        <canvas class="spark" data-series="[0,4.55,10.18,17.19,23.86,30.8,37.09,43.46,50.24,56.92,62.41,68.66,75.02,80.59,87.5,92.98,97.63,104.13]"></canvas>
-        <div class="sector-meta">
-          <span>Turnover RM 195.36M</span>
-          <span>58 Adv / 82 Dec</span>
-        </div>
-      </article><article class="sector-card">
-        <div class="sector-title">
-          <div><b>2. TELECOMMUNICATIONS &amp; MEDIA</b><span>电讯与媒体 · 17 counters</span></div>
+          <div><b>1. TELECOMMUNICATIONS &amp; MEDIA</b><span>电讯与媒体 · 17 counters</span></div>
           <strong class="up"><small>加权涨跌</small>+1.11%</strong>
         </div>
         <canvas class="spark" data-series="[0,0.49,0.44,0.54,0.43,0.38,0.24,0.14,0.25,0.32,0.17,0.27,0.34,0.5,0.67,0.99,1.17,1.11]"></canvas>
@@ -833,7 +823,7 @@
         </div>
       </article><article class="sector-card">
         <div class="sector-title">
-          <div><b>3. HEALTH CARE</b><span>医疗保健 · 30 counters</span></div>
+          <div><b>2. HEALTH CARE</b><span>医疗保健 · 30 counters</span></div>
           <strong class="up"><small>加权涨跌</small>+0.07%</strong>
         </div>
         <canvas class="spark" data-series="[0,-0.08,-0.12,-0.23,-0.33,-0.32,-0.14,-0.06,-0.24,0.09,0.15,0.26,0.28,0.22,0.29,0.52,0.52,0.07]"></canvas>
@@ -843,7 +833,7 @@
         </div>
       </article><article class="sector-card">
         <div class="sector-title">
-          <div><b>4. TRANSPORTATION &amp; LOGISTICS</b><span>交通与物流 · 34 counters</span></div>
+          <div><b>3. TRANSPORTATION &amp; LOGISTICS</b><span>交通与物流 · 34 counters</span></div>
           <strong class="down"><small>加权涨跌</small>-0.03%</strong>
         </div>
         <canvas class="spark" data-series="[0,0.45,0.31,-0.03,-0.05,-0.13,0,-0.37,-0.46,-0.19,-0.25,-0.4,-0.41,-0.34,-0.11,0.06,0.07,-0.03]"></canvas>
@@ -853,13 +843,23 @@
         </div>
       </article><article class="sector-card">
         <div class="sector-title">
-          <div><b>5. PLANTATION</b><span>种植 · 50 counters</span></div>
+          <div><b>4. PLANTATION</b><span>种植 · 50 counters</span></div>
           <strong class="down"><small>加权涨跌</small>-0.27%</strong>
         </div>
         <canvas class="spark" data-series="[0,-0.2,0,-0.04,-0.04,0.08,0.18,0.17,0.14,0.21,0.22,-0.05,-0.06,-0.23,-0.34,-0.35,-0.37,-0.27]"></canvas>
         <div class="sector-meta">
           <span>Turnover RM 118.75M</span>
           <span>11 Adv / 20 Dec</span>
+        </div>
+      </article><article class="sector-card">
+        <div class="sector-title">
+          <div><b>5. CONSUMER PRODUCTS &amp; SERVICES</b><span>消费产品与服务 · 127 counters</span></div>
+          <strong class="down"><small>加权涨跌</small>-0.38%</strong>
+        </div>
+        <canvas class="spark" data-series="[0,0.24,0.51,0.08,-0.08,0.06,0.06,-0.16,-0.19,-0.38,-0.51,-0.77,-0.58,-0.41,-0.58,-0.72,-0.41,-0.38]"></canvas>
+        <div class="sector-meta">
+          <span>Turnover RM 107.11M</span>
+          <span>31 Adv / 49 Dec</span>
         </div>
       </article></div>
         <p class="source-line">此处 Top 5 sector 按 Bursa Malaysia sector classification 大类归并后，以市值加权涨跌幅由强到弱排序；右上角百分比 = 市值加权 sector 当天涨跌幅；底部 Adv / Dec = 该板块上涨/下跌家数；Turnover = 板块成分股成交额合计。</p>
@@ -868,47 +868,8 @@
 
     <section>
       <div class="panel">
-        <div class="section-title"><h2>各 Bursa Sector 量化候选股与股价</h2><small class="section-time" title="页面生成：Fri, Dec 11, 2026, 08:57 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-11 20:57 GMT+8</small></div>
+        <div class="section-title"><h2>各 Bursa Sector 量化候选股与股价</h2><small class="section-time" title="页面生成：Sat, Dec 12, 2026, 10:12 PM GMT+8；主要行情日：2026-12-11">更新：2026-12-12 22:12 GMT+8</small></div>
         <div class="recommendations"><div class="recommend-block">
-        <div class="recommend-head">
-          <div>
-            <b>INDUSTRIAL PRODUCTS &amp; SERVICES</b>
-            <span>工业产品与服务 · 216 counters</span>
-          </div>
-          <em class="up">+104%</em>
-        </div>
-        <table>
-          <thead><tr><th>股票</th><th>股价</th><th>涨跌</th><th>评分</th></tr></thead>
-          <tbody>
-          <tr>
-                <td><b>PHB</b><span>Pegasus Heights Bhd</span></td>
-                <td>0.230</td>
-                <td class="up">+4500%</td>
-                <td>4,307.4</td>
-              </tr><tr>
-                <td><b>MEGAFB</b><span>Mega Fortris Berhad</span></td>
-                <td>2.61</td>
-                <td class="up">+1.95%</td>
-                <td>67.8</td>
-              </tr><tr>
-                <td><b>COMFORT</b><span>Comfort Gloves Bhd.</span></td>
-                <td>0.240</td>
-                <td class="up">+2.13%</td>
-                <td>40.3</td>
-              </tr><tr>
-                <td><b>ASTEEL</b><span>ASTEEL Group Bhd</span></td>
-                <td>0.135</td>
-                <td class="up">0.00%</td>
-                <td>39.0</td>
-              </tr><tr>
-                <td><b>CSCSTEL</b><span>CSC Steel Holdings Bhd.</span></td>
-                <td>1.26</td>
-                <td class="up">+0.80%</td>
-                <td>38.4</td>
-              </tr>
-          </tbody>
-        </table>
-      </div><div class="recommend-block">
         <div class="recommend-head">
           <div>
             <b>TELECOMMUNICATIONS &amp; MEDIA</b>
@@ -1376,6 +1337,45 @@
               </tr>
           </tbody>
         </table>
+      </div><div class="recommend-block">
+        <div class="recommend-head">
+          <div>
+            <b>INDUSTRIAL PRODUCTS &amp; SERVICES</b>
+            <span>工业产品与服务 · 216 counters</span>
+          </div>
+          <em class="down">-2.58%</em>
+        </div>
+        <table>
+          <thead><tr><th>股票</th><th>股价</th><th>涨跌</th><th>评分</th></tr></thead>
+          <tbody>
+          <tr>
+                <td><b>MEGAFB</b><span>Mega Fortris Berhad</span></td>
+                <td>2.61</td>
+                <td class="up">+1.95%</td>
+                <td>67.8</td>
+              </tr><tr>
+                <td><b>COMFORT</b><span>Comfort Gloves Bhd.</span></td>
+                <td>0.240</td>
+                <td class="up">+2.13%</td>
+                <td>40.3</td>
+              </tr><tr>
+                <td><b>ASTEEL</b><span>ASTEEL Group Bhd</span></td>
+                <td>0.135</td>
+                <td class="up">0.00%</td>
+                <td>39.0</td>
+              </tr><tr>
+                <td><b>CSCSTEL</b><span>CSC Steel Holdings Bhd.</span></td>
+                <td>1.26</td>
+                <td class="up">+0.80%</td>
+                <td>38.4</td>
+              </tr><tr>
+                <td><b>TSA</b><span>TSA Group Bhd</span></td>
+                <td>1.07</td>
+                <td class="up">+2.88%</td>
+                <td>38.2</td>
+              </tr>
+          </tbody>
+        </table>
       </div></div>
         <p class="source-line">Sector 按市值加权涨跌幅由强到弱排列；每个 Bursa Malaysia sector classification 大类列出 5 个量化候选股。候选股按技术评分、流动性、成交额、近期表现、估值与股息等字段综合排序。这不是投资建议，买卖前仍需核对公司公告、财报和个人风险承受能力。</p>
       </div>
@@ -1385,7 +1385,7 @@
   </main>
 
   <script>
-    const DATA = {"klciPrices":[{"date":"2026-12-11","open":1525.699951171875,"high":1534.0899658203125,"low":1520.8199462890625,"close":1531.8399658203125,"change":-4.6400146484375,"pctChange":-0.0030198991899796327,"volume":0},{"date":"2026-12-10","open":1539.8800048828125,"high":1542.219970703125,"low":1527.9200439453125,"close":1536.47998046875,"change":-2.31005859375,"pctChange":-0.0015012175378763119,"volume":183007800},{"date":"2026-12-09","open":1545.02001953125,"high":1545.02001953125,"low":1531.0400390625,"close":1538.7900390625,"change":-8.510009765625,"pctChange":-0.005499909194774605,"volume":244496500},{"date":"2026-12-08","open":1564.050048828125,"high":1568.489990234375,"low":1542.6800537109375,"close":1547.300048828125,"change":-18.0999755859375,"pctChange":-0.011562524149514062,"volume":235550300},{"date":"2026-12-07","open":1584.0400390625,"high":1584.0400390625,"low":1561.4100341796875,"close":1565.4000244140625,"change":-17.010009765625,"pctChange":-0.010749432446845482,"volume":199139800},{"date":"2026-12-04","open":1599.8299560546875,"high":1600.760009765625,"low":1578.47998046875,"close":1582.4100341796875,"change":-13.6400146484375,"pctChange":-0.008546107096361088,"volume":221846100},{"date":"2026-12-03","open":1603.3699951171875,"high":1604.1600341796875,"low":1594.3599853515625,"close":1596.050048828125,"change":-6.64990234375,"pctChange":-0.004149187337834303,"volume":183149000},{"date":"2026-12-02","open":1606.5400390625,"high":1606.8299560546875,"low":1595.77001953125,"close":1602.699951171875,"change":-5.6700439453125,"pctChange":-0.0035253355649048743,"volume":228629300},{"date":"2026-12-01","open":1610.1800537109375,"high":1610.1800537109375,"low":1593.3399658203125,"close":1608.3699951171875,"change":-1.030029296875,"pctChange":-0.0006400082522988683,"volume":224314200},{"date":"2026-11-30","open":1592.030029296875,"high":1609.4000244140625,"low":1590.800048828125,"close":1609.4000244140625,"change":20.1600341796875,"pctChange":0.012685330285902493,"volume":493301600},{"date":"2026-11-27","open":1570.8299560546875,"high":1592.449951171875,"low":1564.52001953125,"close":1589.239990234375,"change":18.260009765625,"pctChange":0.01162332428970646,"volume":220230400},{"date":"2026-11-26","open":1563.1500244140625,"high":1584.9599609375,"low":1563.1500244140625,"close":1570.97998046875,"change":8.68994140625,"pctChange":0.005562309935397569,"volume":290430800},{"date":"2026-11-25","open":1561.030029296875,"high":1565.1700439453125,"low":1555.030029296875,"close":1562.2900390625,"change":0.6099853515625,"pctChange":0.0003905955961421318,"volume":165672600},{"date":"2026-11-24","open":1561.3199462890625,"high":1572.2900390625,"low":1560.8199462890625,"close":1561.6800537109375,"change":12.6300048828125,"pctChange":0.00815338722746063,"volume":234593400},{"date":"2026-11-23","open":1547.43994140625,"high":1555.25,"low":1544.9599609375,"close":1549.050048828125,"change":-7.4599609375,"pctChange":-0.004792748450505179,"volume":251812300},{"date":"2026-11-20","open":1556.9200439453125,"high":1559.1099853515625,"low":1548.6700439453125,"close":1556.510009765625,"change":-9.6500244140625,"pctChange":-0.0061615825991351665,"volume":218073800},{"date":"2026-11-19","open":1560.469970703125,"high":1566.1600341796875,"low":1556.510009765625,"close":1566.1600341796875,"change":-0.5699462890625,"pctChange":-0.0003637808021596534,"volume":200557300},{"date":"2026-11-18","open":1574.449951171875,"high":1575.22998046875,"low":1564.7099609375,"close":1566.72998046875,"change":-8.4200439453125,"pctChange":-0.005345550464911848,"volume":235840600},{"date":"2026-11-17","open":1584.6099853515625,"high":1585.0999755859375,"low":1570.219970703125,"close":1575.1500244140625,"change":-12.8800048828125,"pctChange":-0.008110680934991716,"volume":275895900},{"date":"2026-11-16","open":1575.9000244140625,"high":1593.02001953125,"low":1572.550048828125,"close":1588.030029296875,"change":5.4400634765625,"pctChange":0.003437443427579627,"volume":165585100},{"date":"2026-11-13","open":1585.489990234375,"high":1588.0999755859375,"low":1579.6600341796875,"close":1582.5899658203125,"change":-3.3699951171875,"pctChange":-0.002124892935629606,"volume":180130600},{"date":"2026-11-12","open":1591.5799560546875,"high":1592.8900146484375,"low":1583.6600341796875,"close":1585.9599609375,"change":-9.22998046875,"pctChange":-0.005786132565889458,"volume":230231100},{"date":"2026-11-11","open":1602.050048828125,"high":1602.5400390625,"low":1588.75,"close":1595.18994140625,"change":-8.8800048828125,"pctChange":-0.005535921237945987,"volume":182846800},{"date":"2026-11-10","open":1626.550048828125,"high":1626.550048828125,"low":1595.260009765625,"close":1604.0699462890625,"change":-12.510009765625,"pctChange":-0.007738565431774905,"volume":224255800},{"date":"2026-11-06","open":1620.550048828125,"high":1620.550048828125,"low":1610.800048828125,"close":1616.5799560546875,"change":-19.280029296875,"pctChange":-0.01178586765953049,"volume":221859700},{"date":"2026-11-05","open":1623.280029296875,"high":1642.43994140625,"low":1622.6199951171875,"close":1635.8599853515625,"change":19.2999267578125,"pctChange":0.011938886313077386,"volume":266646900},{"date":"2026-11-04","open":1623.31005859375,"high":1623.31005859375,"low":1614.3399658203125,"close":1616.56005859375,"change":-5.2899169921875,"pctChange":-0.003261656177709269,"volume":184142900},{"date":"2026-11-03","open":1620.760009765625,"high":1625.8800048828125,"low":1616.18994140625,"close":1621.8499755859375,"change":2.3399658203125,"pctChange":0.0014448603628273585,"volume":194966300},{"date":"2026-11-02","open":1613.2099609375,"high":1623.3299560546875,"low":1607.1500244140625,"close":1619.510009765625,"change":3.9100341796875,"pctChange":0.0024201746959481283,"volume":144747200},{"date":"2026-10-30","open":1611.8599853515625,"high":1620.760009765625,"low":1606.719970703125,"close":1615.5999755859375,"change":4.43994140625,"pctChange":0.0027557420194515747,"volume":224979500}],"intradayCandles":[{"time":"8am","open":1525.699951171875,"high":1534.0899658203125,"low":1525.3018505859375,"close":1525.699951171875},{"time":"9am","open":1525.699951171875,"high":1526.2971020507812,"low":1522.714196777344,"close":1523.31134765625},{"time":"10am","open":1523.31134765625,"high":1524.1075488281251,"low":1520.8199462890625,"close":1521.18814453125},{"time":"11am","open":1521.18814453125,"high":1522.3824462890625,"low":1520.8199462890625,"close":1521.984345703125},{"time":"12pm","open":1521.984345703125,"high":1522.5814965820311,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"1pm","open":1520.8199462890625,"high":1521.6161474609376,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"2pm","open":1520.8199462890625,"high":1521.218046875,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"3pm","open":1520.8199462890625,"high":1521.4170971679687,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"4pm","open":1520.8199462890625,"high":1523.2085498046877,"low":1520.8199462890625,"close":1522.4123486328126},{"time":"5pm","open":1522.4123486328126,"high":1532.23806640625,"low":1522.014248046875,"close":1531.8399658203125}],"marketSummary":[{"date":"2026-12-11","gainers":198,"losers":342,"unchanged":320,"untraded":0,"total":860,"bullRatio":0.36666666666666664,"indexClose":1531.8399658203125,"indexChange":-4.6400146484375,"indexPctChange":-0.0030198991899796327,"source":"TradingView breadth","breadthAvailable":true,"volumeAvailable":false,"isDelayed":false},{"date":"2026-12-10","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1536.47998046875,"indexChange":-2.31005859375,"indexPctChange":-0.0015012175378763119,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-09","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1538.7900390625,"indexChange":-8.510009765625,"indexPctChange":-0.005499909194774605,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-08","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1547.300048828125,"indexChange":-18.0999755859375,"indexPctChange":-0.011562524149514062,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-07","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1565.4000244140625,"indexChange":-17.010009765625,"indexPctChange":-0.010749432446845482,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-04","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1582.4100341796875,"indexChange":-13.6400146484375,"indexPctChange":-0.008546107096361088,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-03","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1596.050048828125,"indexChange":-6.64990234375,"indexPctChange":-0.004149187337834303,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-02","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1602.699951171875,"indexChange":-5.6700439453125,"indexPctChange":-0.0035253355649048743,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-01","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1608.3699951171875,"indexChange":-1.030029296875,"indexPctChange":-0.0006400082522988683,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-30","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1609.4000244140625,"indexChange":20.1600341796875,"indexPctChange":0.012685330285902493,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-27","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1589.239990234375,"indexChange":18.260009765625,"indexPctChange":0.01162332428970646,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-26","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1570.97998046875,"indexChange":8.68994140625,"indexPctChange":0.005562309935397569,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-25","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1562.2900390625,"indexChange":0.6099853515625,"indexPctChange":0.0003905955961421318,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-24","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1561.6800537109375,"indexChange":12.6300048828125,"indexPctChange":0.00815338722746063,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-23","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1549.050048828125,"indexChange":-7.4599609375,"indexPctChange":-0.004792748450505179,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-20","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1556.510009765625,"indexChange":-9.6500244140625,"indexPctChange":-0.0061615825991351665,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-19","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1566.1600341796875,"indexChange":-0.5699462890625,"indexPctChange":-0.0003637808021596534,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-18","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1566.72998046875,"indexChange":-8.4200439453125,"indexPctChange":-0.005345550464911848,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-17","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1575.1500244140625,"indexChange":-12.8800048828125,"indexPctChange":-0.008110680934991716,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-16","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1588.030029296875,"indexChange":5.4400634765625,"indexPctChange":0.003437443427579627,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-13","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1582.5899658203125,"indexChange":-3.3699951171875,"indexPctChange":-0.002124892935629606,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-12","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1585.9599609375,"indexChange":-9.22998046875,"indexPctChange":-0.005786132565889458,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-11","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1595.18994140625,"indexChange":-8.8800048828125,"indexPctChange":-0.005535921237945987,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-10","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1604.0699462890625,"indexChange":-12.510009765625,"indexPctChange":-0.007738565431774905,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-06","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1616.5799560546875,"indexChange":-19.280029296875,"indexPctChange":-0.01178586765953049,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-05","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1635.8599853515625,"indexChange":19.2999267578125,"indexPctChange":0.011938886313077386,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-04","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1616.56005859375,"indexChange":-5.2899169921875,"indexPctChange":-0.003261656177709269,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-03","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1621.8499755859375,"indexChange":2.3399658203125,"indexPctChange":0.0014448603628273585,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-02","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1619.510009765625,"indexChange":3.9100341796875,"indexPctChange":0.0024201746959481283,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-10-30","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1615.5999755859375,"indexChange":4.43994140625,"indexPctChange":0.0027557420194515747,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false}],"sectors":[{"sector":"Industrial Products & Services","sectorZh":"工业产品与服务","spark":[0,4.55,10.18,17.19,23.86,30.8,37.09,43.46,50.24,56.92,62.41,68.66,75.02,80.59,87.5,92.98,97.63,104.13],"weightedChange":104.13018218613789},{"sector":"Telecommunications & Media","sectorZh":"电讯与媒体","spark":[0,0.49,0.44,0.54,0.43,0.38,0.24,0.14,0.25,0.32,0.17,0.27,0.34,0.5,0.67,0.99,1.17,1.11],"weightedChange":1.1099497505606508},{"sector":"Health Care","sectorZh":"医疗保健","spark":[0,-0.08,-0.12,-0.23,-0.33,-0.32,-0.14,-0.06,-0.24,0.09,0.15,0.26,0.28,0.22,0.29,0.52,0.52,0.07],"weightedChange":0.06721471471307924},{"sector":"Transportation & Logistics","sectorZh":"交通与物流","spark":[0,0.45,0.31,-0.03,-0.05,-0.13,0,-0.37,-0.46,-0.19,-0.25,-0.4,-0.41,-0.34,-0.11,0.06,0.07,-0.03],"weightedChange":-0.034774544479069545},{"sector":"Plantation","sectorZh":"种植","spark":[0,-0.2,0,-0.04,-0.04,0.08,0.18,0.17,0.14,0.21,0.22,-0.05,-0.06,-0.23,-0.34,-0.35,-0.37,-0.27],"weightedChange":-0.26952670578286064}],"generatedLabel":"Fri, Dec 11, 2026, 08:57 PM GMT+8","generatedShortLabel":"2026-12-11 20:57 GMT+8"};
+    const DATA = {"klciPrices":[{"date":"2026-12-11","open":1525.699951171875,"high":1534.0899658203125,"low":1520.8199462890625,"close":1531.8399658203125,"change":-4.6400146484375,"pctChange":-0.0030198991899796327,"volume":159391500},{"date":"2026-12-10","open":1539.8800048828125,"high":1542.219970703125,"low":1527.9200439453125,"close":1536.47998046875,"change":-2.31005859375,"pctChange":-0.0015012175378763119,"volume":183007800},{"date":"2026-12-09","open":1545.02001953125,"high":1545.02001953125,"low":1531.0400390625,"close":1538.7900390625,"change":-8.510009765625,"pctChange":-0.005499909194774605,"volume":244496500},{"date":"2026-12-08","open":1564.050048828125,"high":1568.489990234375,"low":1542.6800537109375,"close":1547.300048828125,"change":-18.0999755859375,"pctChange":-0.011562524149514062,"volume":235550300},{"date":"2026-12-07","open":1584.0400390625,"high":1584.0400390625,"low":1561.4100341796875,"close":1565.4000244140625,"change":-17.010009765625,"pctChange":-0.010749432446845482,"volume":199139800},{"date":"2026-12-04","open":1599.8299560546875,"high":1600.760009765625,"low":1578.47998046875,"close":1582.4100341796875,"change":-13.6400146484375,"pctChange":-0.008546107096361088,"volume":221846100},{"date":"2026-12-03","open":1603.3699951171875,"high":1604.1600341796875,"low":1594.3599853515625,"close":1596.050048828125,"change":-6.64990234375,"pctChange":-0.004149187337834303,"volume":183149000},{"date":"2026-12-02","open":1606.5400390625,"high":1606.8299560546875,"low":1595.77001953125,"close":1602.699951171875,"change":-5.6700439453125,"pctChange":-0.0035253355649048743,"volume":228629300},{"date":"2026-12-01","open":1610.1800537109375,"high":1610.1800537109375,"low":1593.3399658203125,"close":1608.3699951171875,"change":-1.030029296875,"pctChange":-0.0006400082522988683,"volume":224314200},{"date":"2026-11-30","open":1592.030029296875,"high":1609.4000244140625,"low":1590.800048828125,"close":1609.4000244140625,"change":20.1600341796875,"pctChange":0.012685330285902493,"volume":493301600},{"date":"2026-11-27","open":1570.8299560546875,"high":1592.449951171875,"low":1564.52001953125,"close":1589.239990234375,"change":18.260009765625,"pctChange":0.01162332428970646,"volume":220230400},{"date":"2026-11-26","open":1563.1500244140625,"high":1584.9599609375,"low":1563.1500244140625,"close":1570.97998046875,"change":8.68994140625,"pctChange":0.005562309935397569,"volume":290430800},{"date":"2026-11-25","open":1561.030029296875,"high":1565.1700439453125,"low":1555.030029296875,"close":1562.2900390625,"change":0.6099853515625,"pctChange":0.0003905955961421318,"volume":165672600},{"date":"2026-11-24","open":1561.3199462890625,"high":1572.2900390625,"low":1560.8199462890625,"close":1561.6800537109375,"change":12.6300048828125,"pctChange":0.00815338722746063,"volume":234593400},{"date":"2026-11-23","open":1547.43994140625,"high":1555.25,"low":1544.9599609375,"close":1549.050048828125,"change":-7.4599609375,"pctChange":-0.004792748450505179,"volume":251812300},{"date":"2026-11-20","open":1556.9200439453125,"high":1559.1099853515625,"low":1548.6700439453125,"close":1556.510009765625,"change":-9.6500244140625,"pctChange":-0.0061615825991351665,"volume":218073800},{"date":"2026-11-19","open":1560.469970703125,"high":1566.1600341796875,"low":1556.510009765625,"close":1566.1600341796875,"change":-0.5699462890625,"pctChange":-0.0003637808021596534,"volume":200557300},{"date":"2026-11-18","open":1574.449951171875,"high":1575.22998046875,"low":1564.7099609375,"close":1566.72998046875,"change":-8.4200439453125,"pctChange":-0.005345550464911848,"volume":235840600},{"date":"2026-11-17","open":1584.6099853515625,"high":1585.0999755859375,"low":1570.219970703125,"close":1575.1500244140625,"change":-12.8800048828125,"pctChange":-0.008110680934991716,"volume":275895900},{"date":"2026-11-16","open":1575.9000244140625,"high":1593.02001953125,"low":1572.550048828125,"close":1588.030029296875,"change":5.4400634765625,"pctChange":0.003437443427579627,"volume":165585100},{"date":"2026-11-13","open":1585.489990234375,"high":1588.0999755859375,"low":1579.6600341796875,"close":1582.5899658203125,"change":-3.3699951171875,"pctChange":-0.002124892935629606,"volume":180130600},{"date":"2026-11-12","open":1591.5799560546875,"high":1592.8900146484375,"low":1583.6600341796875,"close":1585.9599609375,"change":-9.22998046875,"pctChange":-0.005786132565889458,"volume":230231100},{"date":"2026-11-11","open":1602.050048828125,"high":1602.5400390625,"low":1588.75,"close":1595.18994140625,"change":-8.8800048828125,"pctChange":-0.005535921237945987,"volume":182846800},{"date":"2026-11-10","open":1626.550048828125,"high":1626.550048828125,"low":1595.260009765625,"close":1604.0699462890625,"change":-12.510009765625,"pctChange":-0.007738565431774905,"volume":224255800},{"date":"2026-11-06","open":1620.550048828125,"high":1620.550048828125,"low":1610.800048828125,"close":1616.5799560546875,"change":-19.280029296875,"pctChange":-0.01178586765953049,"volume":221859700},{"date":"2026-11-05","open":1623.280029296875,"high":1642.43994140625,"low":1622.6199951171875,"close":1635.8599853515625,"change":19.2999267578125,"pctChange":0.011938886313077386,"volume":266646900},{"date":"2026-11-04","open":1623.31005859375,"high":1623.31005859375,"low":1614.3399658203125,"close":1616.56005859375,"change":-5.2899169921875,"pctChange":-0.003261656177709269,"volume":184142900},{"date":"2026-11-03","open":1620.760009765625,"high":1625.8800048828125,"low":1616.18994140625,"close":1621.8499755859375,"change":2.3399658203125,"pctChange":0.0014448603628273585,"volume":194966300},{"date":"2026-11-02","open":1613.2099609375,"high":1623.3299560546875,"low":1607.1500244140625,"close":1619.510009765625,"change":3.9100341796875,"pctChange":0.0024201746959481283,"volume":144747200},{"date":"2026-10-30","open":1611.8599853515625,"high":1620.760009765625,"low":1606.719970703125,"close":1615.5999755859375,"change":4.43994140625,"pctChange":0.0027557420194515747,"volume":224979500}],"intradayCandles":[{"time":"8am","open":1525.699951171875,"high":1534.0899658203125,"low":1525.3018505859375,"close":1525.699951171875},{"time":"9am","open":1525.699951171875,"high":1526.2971020507812,"low":1522.714196777344,"close":1523.31134765625},{"time":"10am","open":1523.31134765625,"high":1524.1075488281251,"low":1520.8199462890625,"close":1521.18814453125},{"time":"11am","open":1521.18814453125,"high":1522.3824462890625,"low":1520.8199462890625,"close":1521.984345703125},{"time":"12pm","open":1521.984345703125,"high":1522.5814965820311,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"1pm","open":1520.8199462890625,"high":1521.6161474609376,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"2pm","open":1520.8199462890625,"high":1521.218046875,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"3pm","open":1520.8199462890625,"high":1521.4170971679687,"low":1520.8199462890625,"close":1520.8199462890625},{"time":"4pm","open":1520.8199462890625,"high":1523.2085498046877,"low":1520.8199462890625,"close":1522.4123486328126},{"time":"5pm","open":1522.4123486328126,"high":1532.23806640625,"low":1522.014248046875,"close":1531.8399658203125}],"marketSummary":[{"date":"2026-12-11","gainers":197,"losers":343,"unchanged":320,"untraded":0,"total":860,"bullRatio":0.3648148148148148,"indexClose":1531.8399658203125,"indexChange":-4.6400146484375,"indexPctChange":-0.0030198991899796327,"source":"TradingView breadth","breadthAvailable":true,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-10","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1536.47998046875,"indexChange":-2.31005859375,"indexPctChange":-0.0015012175378763119,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-09","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1538.7900390625,"indexChange":-8.510009765625,"indexPctChange":-0.005499909194774605,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-08","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1547.300048828125,"indexChange":-18.0999755859375,"indexPctChange":-0.011562524149514062,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-07","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1565.4000244140625,"indexChange":-17.010009765625,"indexPctChange":-0.010749432446845482,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-04","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1582.4100341796875,"indexChange":-13.6400146484375,"indexPctChange":-0.008546107096361088,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-03","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1596.050048828125,"indexChange":-6.64990234375,"indexPctChange":-0.004149187337834303,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-02","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1602.699951171875,"indexChange":-5.6700439453125,"indexPctChange":-0.0035253355649048743,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-12-01","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1608.3699951171875,"indexChange":-1.030029296875,"indexPctChange":-0.0006400082522988683,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-30","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1609.4000244140625,"indexChange":20.1600341796875,"indexPctChange":0.012685330285902493,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-27","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1589.239990234375,"indexChange":18.260009765625,"indexPctChange":0.01162332428970646,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-26","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1570.97998046875,"indexChange":8.68994140625,"indexPctChange":0.005562309935397569,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-25","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1562.2900390625,"indexChange":0.6099853515625,"indexPctChange":0.0003905955961421318,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-24","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1561.6800537109375,"indexChange":12.6300048828125,"indexPctChange":0.00815338722746063,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-23","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1549.050048828125,"indexChange":-7.4599609375,"indexPctChange":-0.004792748450505179,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-20","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1556.510009765625,"indexChange":-9.6500244140625,"indexPctChange":-0.0061615825991351665,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-19","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1566.1600341796875,"indexChange":-0.5699462890625,"indexPctChange":-0.0003637808021596534,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-18","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1566.72998046875,"indexChange":-8.4200439453125,"indexPctChange":-0.005345550464911848,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-17","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1575.1500244140625,"indexChange":-12.8800048828125,"indexPctChange":-0.008110680934991716,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-16","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1588.030029296875,"indexChange":5.4400634765625,"indexPctChange":0.003437443427579627,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-13","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1582.5899658203125,"indexChange":-3.3699951171875,"indexPctChange":-0.002124892935629606,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-12","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1585.9599609375,"indexChange":-9.22998046875,"indexPctChange":-0.005786132565889458,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-11","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1595.18994140625,"indexChange":-8.8800048828125,"indexPctChange":-0.005535921237945987,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-10","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1604.0699462890625,"indexChange":-12.510009765625,"indexPctChange":-0.007738565431774905,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-06","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1616.5799560546875,"indexChange":-19.280029296875,"indexPctChange":-0.01178586765953049,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-05","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1635.8599853515625,"indexChange":19.2999267578125,"indexPctChange":0.011938886313077386,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-04","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1616.56005859375,"indexChange":-5.2899169921875,"indexPctChange":-0.003261656177709269,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-03","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1621.8499755859375,"indexChange":2.3399658203125,"indexPctChange":0.0014448603628273585,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-11-02","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1619.510009765625,"indexChange":3.9100341796875,"indexPctChange":0.0024201746959481283,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false},{"date":"2026-10-30","gainers":0,"losers":0,"unchanged":0,"untraded":0,"total":0,"bullRatio":0.5,"indexClose":1615.5999755859375,"indexChange":4.43994140625,"indexPctChange":0.0027557420194515747,"source":"placeholder","breadthAvailable":false,"volumeAvailable":true,"isDelayed":false}],"sectors":[{"sector":"Telecommunications & Media","sectorZh":"电讯与媒体","spark":[0,0.49,0.44,0.54,0.43,0.38,0.24,0.14,0.25,0.32,0.17,0.27,0.34,0.5,0.67,0.99,1.17,1.11],"weightedChange":1.1099497505606508},{"sector":"Health Care","sectorZh":"医疗保健","spark":[0,-0.08,-0.12,-0.23,-0.33,-0.32,-0.14,-0.06,-0.24,0.09,0.15,0.26,0.28,0.22,0.29,0.52,0.52,0.07],"weightedChange":0.06721471471307924},{"sector":"Transportation & Logistics","sectorZh":"交通与物流","spark":[0,0.45,0.31,-0.03,-0.05,-0.13,0,-0.37,-0.46,-0.19,-0.25,-0.4,-0.41,-0.34,-0.11,0.06,0.07,-0.03],"weightedChange":-0.034774544479069545},{"sector":"Plantation","sectorZh":"种植","spark":[0,-0.2,0,-0.04,-0.04,0.08,0.18,0.17,0.14,0.21,0.22,-0.05,-0.06,-0.23,-0.34,-0.35,-0.37,-0.27],"weightedChange":-0.26952670578286064},{"sector":"Consumer Products & Services","sectorZh":"消费产品与服务","spark":[0,0.24,0.51,0.08,-0.08,0.06,0.06,-0.16,-0.19,-0.38,-0.51,-0.77,-0.58,-0.41,-0.58,-0.72,-0.41,-0.38],"weightedChange":-0.3752343150976142}],"generatedLabel":"Sat, Dec 12, 2026, 10:12 PM GMT+8","generatedShortLabel":"2026-12-12 22:12 GMT+8"};
 
     function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
     function drawLine(canvas, values, opts = {}) {
