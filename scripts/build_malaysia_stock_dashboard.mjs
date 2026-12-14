@@ -1376,7 +1376,7 @@ function buildHtml(model) {
 </head>
 <body>
   <div class="topbar">
-    <div class="nav"><b class="active">Dashboard</b><a href="warrants_filtered.html">Warrants</a><b>News</b><b>Screener</b><b>Charts</b><b>Maps</b></div>
+    <div class="nav"><b class="active">Dashboard</b><a href="warrants_filtered.html">Warrants</a><a href="gold_dashboard.html">Gold</a><b>News</b><b>Screener</b><b>Charts</b><b>Maps</b></div>
     <div class="toolbar"><span>${esc(model.generatedLabel)}</span><span class="pill">Theme</span><b>Malaysia</b></div>
   </div>
   <main>
