@@ -779,7 +779,7 @@ function generateHtml({ css, rows, today, cutoff, updatedAt }) {
 </head>
 <body>
   <div class="topbar">
-    <div class="nav"><a href="index.html">Dashboard</a><b class="active">Warrants</b><b>筛选</b><b>Premium</b><b>Sorting</b></div>
+    <div class="nav"><a href="index.html">Dashboard</a><b class="active">Warrants</b><a href="gold_dashboard.html">Gold</a><b>筛选</b><b>Premium</b><b>Sorting</b></div>
     <div class="toolbar">资料更新时间：${formatDateTime(updatedAt)}</div>
   </div>
   <main>

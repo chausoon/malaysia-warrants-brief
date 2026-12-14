@@ -35,4 +35,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update daily Malaysia market brief"
-          file_pattern: "index.html warrants_filtered.html"
+          file_pattern: "index.html warrants_filtered.html gold_dashboard.html data/gold_history.json"

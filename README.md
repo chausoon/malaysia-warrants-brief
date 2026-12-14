@@ -37,3 +37,11 @@ Premium formula:
 ```text
 ((exercise price + ask price * exercise ratio) / underlying price - 1) * 100
 ```
+
+
+## Gold Dashboard
+
+- `gold_dashboard.html`: international XAU/USD and Malaysia gold prices from TOMEI, Poh Kong, Wah Chan and Chiang Heng.
+- `data/gold_history.json`: rolling 30-day daily history, updated by `npm run update`.
+- `scripts/build_gold_dashboard.mjs`: fetches public gold-price pages and builds the Gold Dashboard. Missing source data is marked stale; previous quotes are retained rather than fabricated.
+- Local prices are shown separately for 999 and 916 (MYR/gram). Chiang Heng sell/buy rates are kept separate when both are published.
