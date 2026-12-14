@@ -6,7 +6,7 @@ const SOURCES = [
   { id: "tomei", name: "TOMEI", url: "https://price-api.tomei.com.my/v1.0/price/gold-jewellery-and-silver-coin-prices/live-quotes-table" },
   { id: "poh-kong", name: "Poh Kong", url: "https://www.pohkong.com.my/" },
   { id: "wah-chan", name: "Wah Chan", url: "https://wahchan.com.my/gold-price/" },
-  { id: "chiang-heng", name: "Chiang Heng", url: "https://www.chgold.com.my/home" },
+  { id: "chiang-heng", name: "Chiang Heng", url: "https://chiangheng.com/" },
 ];
 const USER_AGENT = "Mozilla/5.0 (compatible; MalaysiaGoldDashboard/1.0)";
 const fmt = (value, digits = 2) => Number.isFinite(value)
@@ -132,12 +132,12 @@ async function main() {
   const sourcePrices = Object.fromEntries(fetched), internationalToday = international.length ? international[international.length - 1] : null;
   const day = { date: today, international: internationalToday || existing.international || previous.international || null, sources: {} };
   for (const source of SOURCES) {
-    const fresh = sourcePrices[source.id], old = existing.sources?.[source.id] || previous.sources?.[source.id] || {};
+    const fresh = sourcePrices[source.id], old = existing.sources?.[source.id] || previous.sources?.[source.id] || {}, baseline = previous.sources?.[source.id] || {};
     const fields = ["sell999", "buy999", "sell916", "buy916"], snap = {};
     for (const field of fields) {
       snap[field] = fresh?.[field] ?? old[field] ?? null;
       const prior = old[field];
-      snap[field + "Change"] = change(snap[field], prior);
+      snap[field + "Change"] = change(snap[field], baseline[field] ?? prior);
     }
     snap.observedAt = fresh && fields.some(field => fresh[field] != null) ? new Date().toISOString() : old.observedAt || null;
     snap.status = fresh && fields.some(field => fresh[field] != null) ? "updated" : "stale";
