@@ -1,8 +1,243 @@
 {
   "days": [
     {
+      "date": "2026-11-03",
+      "sources": {},
+      "international": {
+        "date": "2026-11-03",
+        "close": 3940.4
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "sources": {},
+      "international": {
+        "date": "2026-11-04",
+        "close": 4073
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "sources": {},
+      "international": {
+        "date": "2026-11-05",
+        "close": 4113.5
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "sources": {},
+      "international": {
+        "date": "2026-11-06",
+        "close": 4074.9
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "sources": {},
+      "international": {
+        "date": "2026-11-09",
+        "close": 4114.5
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "sources": {},
+      "international": {
+        "date": "2026-11-10",
+        "close": 4030.2
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "sources": {},
+      "international": {
+        "date": "2026-11-11",
+        "close": 4000.5
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "sources": {},
+      "international": {
+        "date": "2026-11-12",
+        "close": 3885.3
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "sources": {},
+      "international": {
+        "date": "2026-11-13",
+        "close": 3886.3
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "sources": {},
+      "international": {
+        "date": "2026-11-16",
+        "close": 3853
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "sources": {},
+      "international": {
+        "date": "2026-11-17",
+        "close": 3864.2
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "sources": {},
+      "international": {
+        "date": "2026-11-18",
+        "close": 3741.9
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "sources": {},
+      "international": {
+        "date": "2026-11-19",
+        "close": 3685.5
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "sources": {},
+      "international": {
+        "date": "2026-11-20",
+        "close": 3515.4
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "sources": {},
+      "international": {
+        "date": "2026-11-23",
+        "close": 3651.4
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "sources": {},
+      "international": {
+        "date": "2026-11-24",
+        "close": 3553.05
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "sources": {},
+      "international": {
+        "date": "2026-11-25",
+        "close": 3580.25
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "sources": {},
+      "international": {
+        "date": "2026-11-26",
+        "close": 3566.2
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "sources": {},
+      "international": {
+        "date": "2026-11-27",
+        "close": 3650
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "sources": {},
+      "international": {
+        "date": "2026-11-30",
+        "close": 3652.67
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "sources": {},
+      "international": {
+        "date": "2026-12-01",
+        "close": 3604.69
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "sources": {},
+      "international": {
+        "date": "2026-12-02",
+        "close": 3661.57
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "sources": {},
+      "international": {
+        "date": "2026-12-03",
+        "close": 3733.81
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "sources": {},
+      "international": {
+        "date": "2026-12-04",
+        "close": 3792.49
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "sources": {},
+      "international": {
+        "date": "2026-12-07",
+        "close": 3778.35
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "sources": {},
+      "international": {
+        "date": "2026-12-08",
+        "close": 3758.92
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "sources": {},
+      "international": {
+        "date": "2026-12-09",
+        "close": 3835.32
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "sources": {},
+      "international": {
+        "date": "2026-12-10",
+        "close": 3682.91
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "sources": {},
+      "international": {
+        "date": "2026-12-11",
+        "close": 3730.96
+      }
+    },
+    {
       "date": "2026-12-14",
-      "international": null,
+      "international": {
+        "date": "2026-12-14",
+        "close": 3706.08
+      },
       "sources": {
         "tomei": {
           "sell999": null,
@@ -31,8 +266,8 @@
         "poh-kong": {
           "sell999": 625,
           "sell999Change": {
-            "amount": null,
-            "pct": null
+            "amount": 0,
+            "pct": 0
           },
           "buy999": null,
           "buy999Change": {
@@ -41,22 +276,22 @@
           },
           "sell916": 575,
           "sell916Change": {
-            "amount": null,
-            "pct": null
+            "amount": 0,
+            "pct": 0
           },
           "buy916": null,
           "buy916Change": {
             "amount": null,
             "pct": null
           },
-          "observedAt": "2026-12-14T14:30:34.586Z",
+          "observedAt": "2026-12-14T14:32:01.967Z",
           "status": "updated"
         },
         "wah-chan": {
           "sell999": 625,
           "sell999Change": {
-            "amount": null,
-            "pct": null
+            "amount": 0,
+            "pct": 0
           },
           "buy999": null,
           "buy999Change": {
@@ -65,8 +300,8 @@
           },
           "sell916": 575,
           "sell916Change": {
-            "amount": null,
-            "pct": null
+            "amount": 0,
+            "pct": 0
           },
           "buy916": null,
           "buy916Change": {
@@ -74,7 +309,7 @@
             "pct": null
           },
           "observedAt": "2026-12-14T14:30:34.586Z",
-          "status": "updated"
+          "status": "stale"
         },
         "chiang-heng": {
           "sell999": null,
@@ -103,5 +338,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T14:30:34.587Z"
+  "updatedAt": "2026-12-14T14:32:01.968Z"
 }
