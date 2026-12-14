@@ -60,10 +60,9 @@ function extractRates(source, html) {
 }
 function sourceReferrer(url) { return url.includes("price-api.tomei.com.my") ? "https://etomei.com/" : "https://www.google.com/"; }
 async function fetchText(url) {
-  const response = await fetch(url, {
-    headers: { "user-agent": USER_AGENT, "accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "referer": sourceReferrer(url), "origin": "https://etomei.com" },
-    signal: AbortSignal.timeout(25000),
-  });
+  const headers = { "user-agent": USER_AGENT, "accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "referer": sourceReferrer(url) };
+  if (url.includes("price-api.tomei.com.my")) headers.origin = "https://etomei.com";
+  const response = await fetch(url, { headers, signal: AbortSignal.timeout(25000) });
   if (!response.ok) throw new Error("HTTP " + response.status);
   return response.text();
 }
@@ -79,7 +78,7 @@ async function fetchInternational() {
   const rows = points.map(point => ({
     date: String(point.d || "").slice(0, 10),
     close: Number(point.c),
-  })).filter(item => /^\\d{4}-\\d{2}-\\d{2}$/.test(item.date) && Number.isFinite(item.close) && item.close > 0);
+  })).filter(item => /^\d{4}-\d{2}-\d{2}$/.test(item.date) && Number.isFinite(item.close) && item.close > 0);
   if (!rows.length) throw new Error("XAUS returned no valid daily XAU/USD history");
   return rows.slice(-30);
 }
