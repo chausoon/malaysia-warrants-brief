@@ -6,7 +6,7 @@ const SOURCES = [
   { id: "tomei", name: "TOMEI", url: "https://price-api.tomei.com.my/v1.0/price/gold-jewellery-and-silver-coin-prices/live-quotes-table" },
   { id: "poh-kong", name: "Poh Kong", url: "https://www.pohkong.com.my/" },
   { id: "wah-chan", name: "Wah Chan", url: "https://wahchan.com.my/gold-price/" },
-  { id: "chiang-heng", name: "Chiang Heng", url: "https://chiangheng.com/" },
+  { id: "chiang-heng", name: "Chiang Heng", url: "https://www.chgold.com.my/home" },
 ];
 const USER_AGENT = "Mozilla/5.0 (compatible; MalaysiaGoldDashboard/1.0)";
 const fmt = (value, digits = 2) => Number.isFinite(value)
@@ -41,7 +41,9 @@ function extractLabelPrice(text, purity) {
 function extractChiangHeng(text, purity) {
   const p = purity === "999" ? "999(?:\\.9)?" : "916";
   const row = text.match(new RegExp(p + "\\s+MYR\\s*\\/\\s*Gram\\s+([0-9,.]+)(?:\\s+([0-9,.]+))?", "i"));
-  return row ? { sell: money(row[1]), buy: money(row[2]) } : null;
+  if (row) return { sell: money(row[1]), buy: money(row[2]) };
+  const banner = text.match(new RegExp(p + "\\s+Gold(?:\\s*\\([^)]*\\))?\\s+RM\\s*([0-9,.]+)", "i"));
+  return banner ? { sell: money(banner[1]), buy: null } : null;
 }
 function extractRates(source, html) {
   const text = cleanText(html);
@@ -56,24 +58,29 @@ function extractRates(source, html) {
   }
   return result;
 }
-async function fetchText(url) {
+function sourceReferrer(url) { return url.includes("price-api.tomei.com.my") ? "https://etomei.com/" : "https://www.google.com/"; }\nasync function fetchText(url) {
   const response = await fetch(url, {
-    headers: { "user-agent": USER_AGENT, "accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "referer": "https://www.google.com/" },
+    headers: { "user-agent": USER_AGENT, "accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "referer": sourceReferrer(url), "origin": "https://etomei.com" },
     signal: AbortSignal.timeout(25000),
   });
   if (!response.ok) throw new Error("HTTP " + response.status);
   return response.text();
 }
 async function fetchInternational() {
-  const url = "https://query1.finance.yahoo.com/v8/finance/chart/XAUUSD=X?range=1mo&interval=1d";
-  const response = await fetch(url, { headers: { "user-agent": USER_AGENT }, signal: AbortSignal.timeout(25000) });
-  if (!response.ok) throw new Error("Yahoo Finance HTTP " + response.status);
-  const result = (await response.json())?.chart?.result?.[0];
-  if (!result) throw new Error("Yahoo Finance returned no XAU/USD chart data");
-  const quotes = result.indicators?.quote?.[0] || {};
-  return (result.timestamp || []).map((timestamp, index) => ({
-    date: new Date(timestamp * 1000).toISOString().slice(0, 10), close: Number(quotes.close?.[index] ?? quotes.open?.[index]),
-  })).filter(item => Number.isFinite(item.close) && item.close > 0).slice(-30);
+  const url = "https://xaus.com/api/v1/history?days=30&compact=1";
+  const response = await fetch(url, {
+    headers: { "user-agent": USER_AGENT, "accept": "application/json" },
+    signal: AbortSignal.timeout(25000),
+  });
+  if (!response.ok) throw new Error("XAUS history HTTP " + response.status);
+  const json = await response.json();
+  const points = Array.isArray(json.points) ? json.points : [];
+  const rows = points.map(point => ({
+    date: String(point.d || "").slice(0, 10),
+    close: Number(point.c),
+  })).filter(item => /^\\d{4}-\\d{2}-\\d{2}$/.test(item.date) && Number.isFinite(item.close) && item.close > 0);
+  if (!rows.length) throw new Error("XAUS returned no valid daily XAU/USD history");
+  return rows.slice(-30);
 }
 async function readHistory() {
   try { const parsed = JSON.parse(await fs.readFile(HISTORY_PATH, "utf8")); return Array.isArray(parsed.days) ? parsed : { days: [] }; }
@@ -127,7 +134,7 @@ async function main() {
       const html = await fetchText(source.url), rates = extractRates(source, html);
       if (![rates.sell999, rates.sell916, rates.buy999, rates.buy916].some(value => value != null)) throw new Error("页面未找到可识别的每克报价");
       return [source.id, rates];
-    } catch (error) { errors[source.name] = error.message; return [source.id, null]; }
+    } catch (error) { errors[source.name] = error.message; console.error(source.name + ": " + error.message); return [source.id, null]; }
   }));
   const sourcePrices = Object.fromEntries(fetched), internationalToday = international.length ? international[international.length - 1] : null;
   const day = { date: today, international: internationalToday || existing.international || previous.international || null, sources: {} };
