@@ -58,7 +58,8 @@ function extractRates(source, html) {
   }
   return result;
 }
-function sourceReferrer(url) { return url.includes("price-api.tomei.com.my") ? "https://etomei.com/" : "https://www.google.com/"; }\nasync function fetchText(url) {
+function sourceReferrer(url) { return url.includes("price-api.tomei.com.my") ? "https://etomei.com/" : "https://www.google.com/"; }
+async function fetchText(url) {
   const response = await fetch(url, {
     headers: { "user-agent": USER_AGENT, "accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "referer": sourceReferrer(url), "origin": "https://etomei.com" },
     signal: AbortSignal.timeout(25000),
