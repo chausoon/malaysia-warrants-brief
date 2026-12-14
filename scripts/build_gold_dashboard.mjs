@@ -72,7 +72,7 @@ async function fetchInternational() {
   if (!result) throw new Error("Yahoo Finance returned no XAU/USD chart data");
   const quotes = result.indicators?.quote?.[0] || {};
   return (result.timestamp || []).map((timestamp, index) => ({
-    date: dateKey(new Date(timestamp * 1000)), close: Number(quotes.close?.[index] ?? quotes.open?.[index]),
+    date: new Date(timestamp * 1000).toISOString().slice(0, 10), close: Number(quotes.close?.[index] ?? quotes.open?.[index]),
   })).filter(item => Number.isFinite(item.close) && item.close > 0).slice(-30);
 }
 async function readHistory() {
@@ -143,7 +143,14 @@ async function main() {
     snap.status = fresh && fields.some(field => fresh[field] != null) ? "updated" : "stale";
     day.sources[source.id] = snap;
   }
-  history.days = [...history.days.filter(item => item.date !== today), day].sort((a,b) => a.date.localeCompare(b.date)).slice(-30);
+  const byDate = new Map(history.days.filter(item => item.date !== today).map(item => [item.date, item]));
+  for (const quote of international) {
+    const priorDay = byDate.get(quote.date) || { date: quote.date, sources: {} };
+    priorDay.international = quote;
+    byDate.set(quote.date, priorDay);
+  }
+  byDate.set(today, day);
+  history.days = [...byDate.values()].sort((a,b) => a.date.localeCompare(b.date)).slice(-30);
   history.updatedAt = new Date().toISOString();
   await fs.mkdir(new URL("../data/", import.meta.url), { recursive: true });
   await fs.writeFile(HISTORY_PATH, JSON.stringify(history, null, 2) + "\n", "utf8");
