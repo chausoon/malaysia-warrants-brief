@@ -28,11 +28,22 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Update static pages
-        run: npm run update
+      - name: Update Malaysia stock dashboard
+        run: npm run update:dashboard
+        continue-on-error: true
 
-      - name: Commit updated pages
+      - name: Update warrants page
+        if: ${{ always() }}
+        run: npm run update:warrants
+        continue-on-error: true
+
+      - name: Update gold dashboard and 30-day history
+        if: ${{ always() }}
+        run: npm run update:gold
+
+      - name: Commit updated pages and history
+        if: ${{ always() }}
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update daily Malaysia market brief"
+          commit_message: "Update daily market and gold prices"
           file_pattern: "index.html warrants_filtered.html gold_dashboard.html data/gold_history.json"
