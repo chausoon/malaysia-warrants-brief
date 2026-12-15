@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-03",
-      "sources": {},
-      "international": {
-        "date": "2026-11-03",
-        "close": 3940.4
-      }
-    },
-    {
-      "date": "2026-11-04",
-      "sources": {},
-      "international": {
-        "date": "2026-11-04",
-        "close": 4073
-      }
-    },
-    {
       "date": "2026-11-05",
       "sources": {},
       "international": {
@@ -236,7 +220,7 @@
       "date": "2026-12-14",
       "international": {
         "date": "2026-12-14",
-        "close": 3706.08
+        "close": 3664.63
       },
       "sources": {
         "tomei": {
@@ -336,7 +320,120 @@
           "status": "stale"
         }
       }
+    },
+    {
+      "date": "2026-12-15",
+      "sources": {},
+      "international": {
+        "date": "2026-12-15",
+        "close": 3678.66
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "international": {
+        "date": "2026-12-15",
+        "close": 3678.66
+      },
+      "sources": {
+        "tomei": {
+          "sell999": null,
+          "sell999Change": {
+            "amount": null,
+            "pct": null
+          },
+          "buy999": null,
+          "buy999Change": {
+            "amount": null,
+            "pct": null
+          },
+          "sell916": null,
+          "sell916Change": {
+            "amount": null,
+            "pct": null
+          },
+          "buy916": null,
+          "buy916Change": {
+            "amount": null,
+            "pct": null
+          },
+          "observedAt": null,
+          "status": "stale"
+        },
+        "poh-kong": {
+          "sell999": 625,
+          "sell999Change": {
+            "amount": 0,
+            "pct": 0
+          },
+          "buy999": null,
+          "buy999Change": {
+            "amount": null,
+            "pct": null
+          },
+          "sell916": 575,
+          "sell916Change": {
+            "amount": 0,
+            "pct": 0
+          },
+          "buy916": null,
+          "buy916Change": {
+            "amount": null,
+            "pct": null
+          },
+          "observedAt": "2026-12-15T17:45:15.951Z",
+          "status": "updated"
+        },
+        "wah-chan": {
+          "sell999": 625,
+          "sell999Change": {
+            "amount": 0,
+            "pct": 0
+          },
+          "buy999": null,
+          "buy999Change": {
+            "amount": null,
+            "pct": null
+          },
+          "sell916": 575,
+          "sell916Change": {
+            "amount": 0,
+            "pct": 0
+          },
+          "buy916": null,
+          "buy916Change": {
+            "amount": null,
+            "pct": null
+          },
+          "observedAt": "2026-12-15T17:45:15.951Z",
+          "status": "updated"
+        },
+        "chiang-heng": {
+          "sell999": null,
+          "sell999Change": {
+            "amount": null,
+            "pct": null
+          },
+          "buy999": null,
+          "buy999Change": {
+            "amount": null,
+            "pct": null
+          },
+          "sell916": null,
+          "sell916Change": {
+            "amount": null,
+            "pct": null
+          },
+          "buy916": null,
+          "buy916Change": {
+            "amount": null,
+            "pct": null
+          },
+          "observedAt": null,
+          "status": "stale"
+        }
+      }
     }
   ],
-  "updatedAt": "2026-12-14T14:32:01.968Z"
+  "updatedAt": "2026-12-15T17:45:15.952Z"
 }
