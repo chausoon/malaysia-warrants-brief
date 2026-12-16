@@ -45,3 +45,8 @@ Premium formula:
 - `data/gold_history.json`: rolling 30-day daily history, updated by `npm run update`.
 - `scripts/build_gold_dashboard.mjs`: fetches public gold-price pages and builds the Gold Dashboard. Missing source data is marked stale; previous quotes are retained rather than fabricated.
 - Local prices are shown separately for 999 and 916 (MYR/gram). Chiang Heng sell/buy rates are kept separate when both are published.
+
+
+### Gold dashboard reference pricing
+
+The Gold page displays Malaysia 999/916 spot reference prices separately from each jeweller's own sell/buy quotes. The spot reference is sourced from the public HargaEmas API; it is not a jeweller retail quote. Jeweller cards remain independently sourced and must show stale/unavailable status when a merchant site blocks automated retrieval.
