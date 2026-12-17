@@ -325,7 +325,7 @@
       "date": "2026-12-16",
       "international": {
         "date": "2026-12-16",
-        "close": 3619.19
+        "close": 3658.54
       },
       "marketReference": {
         "sell999": 492.82,
@@ -435,13 +435,13 @@
     {
       "date": "2026-12-17",
       "international": {
-        "date": "2026-12-16",
-        "close": 3619.19
+        "date": "2026-12-17",
+        "close": 3658.31
       },
       "marketReference": {
-        "sell999": 491.66,
-        "sell916": 450.36,
-        "updatedAt": "2026-12-17T03:59:07+08:00",
+        "sell999": 497.15,
+        "sell916": 455.39,
+        "updatedAt": "2026-12-17T11:59:02+08:00",
         "stale": false
       },
       "sources": {
@@ -490,7 +490,7 @@
             "amount": null,
             "pct": null
           },
-          "observedAt": "2026-12-16T20:01:21.911Z",
+          "observedAt": "2026-12-17T03:59:27.201Z",
           "status": "updated"
         },
         "wah-chan": {
@@ -514,8 +514,8 @@
             "amount": null,
             "pct": null
           },
-          "observedAt": "2026-12-16T10:39:43.828Z",
-          "status": "stale"
+          "observedAt": "2026-12-17T03:59:27.201Z",
+          "status": "updated"
         },
         "chiang-heng": {
           "sell999": null,
@@ -544,5 +544,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T20:01:21.912Z"
+  "updatedAt": "2026-12-17T03:59:27.201Z"
 }
