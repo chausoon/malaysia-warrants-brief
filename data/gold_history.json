@@ -1984,9 +1984,9 @@
         "close": 3578.18
       },
       "marketReference": {
-        "sell999": 482.31,
-        "sell916": 441.8,
-        "updatedAt": "2027-01-01T12:44:52+08:00",
+        "sell999": 482.21,
+        "sell916": 441.7,
+        "updatedAt": "2027-01-01T21:14:53+08:00",
         "stale": false
       },
       "sources": {
@@ -2035,7 +2035,7 @@
             "amount": null,
             "pct": null
           },
-          "observedAt": "2027-01-01T04:45:28.804Z",
+          "observedAt": "2027-01-01T13:19:18.789Z",
           "status": "updated"
         },
         "wah-chan": {
@@ -2059,7 +2059,7 @@
             "amount": null,
             "pct": null
           },
-          "observedAt": "2027-01-01T04:45:28.805Z",
+          "observedAt": "2027-01-01T13:19:18.789Z",
           "status": "updated"
         },
         "chiang-heng": {
@@ -2089,5 +2089,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T04:45:28.805Z"
+  "updatedAt": "2027-01-01T13:19:18.789Z"
 }
